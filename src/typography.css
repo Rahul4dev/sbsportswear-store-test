@@ -1,0 +1,11 @@
+#root {
+  font-family: var(--app-font-family);
+  font-size: 16px;
+}
+
+#root :is(p, li, label, summary, small, td, th, a, input, select, textarea),
+#root button:not(.incCart):not(.desCart):not(.delete) {
+  font-family: var(--app-font-family);
+  font-size: max(14px, .92em) !important;
+}
+

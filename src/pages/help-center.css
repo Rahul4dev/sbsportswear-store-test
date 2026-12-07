@@ -1,0 +1,54 @@
+.help-center{min-height:70vh;background:#f7f8f8;color:#173143}
+.help-hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 83% 4%,#f3a185 0,transparent 25%),linear-gradient(115deg,#092435 0%,#0d3347 66%,#194358 100%);color:#fff}
+.help-hero>.container{position:relative;min-height:365px;padding-top:23px;padding-bottom:54px}
+.help-breadcrumb{display:flex;align-items:center;gap:10px;color:#b9c8cf;font-size:11px}
+.help-breadcrumb a{color:#fff}
+.help-hero-content{position:relative;z-index:1;max-width:510px;padding-top:40px}
+.help-eyebrow{color:#db6240;font-size:10px;font-weight:800;letter-spacing:.15em}
+.help-hero .help-eyebrow{color:#ffad95}
+.help-hero h1{margin:11px 0 10px;font-size:clamp(42px,6vw,66px);font-weight:800;line-height:.99;letter-spacing:-.065em}
+.help-hero h1 em{color:#ff9b7e;font-style:normal}
+.help-hero-content>p{max-width:380px;margin:15px 0 22px;color:#d1dde2;font-size:14px;line-height:1.7}
+.help-email-button{display:inline-flex;align-items:center;gap:22px;padding:12px 16px;border-radius:5px;background:#f04b25;color:#fff;font-size:12px;font-weight:750;transition:background .15s ease,transform .15s ease}
+.help-email-button:hover{transform:translateY(-1px);background:#d83a17;color:#fff}
+.help-hero-stamp{position:absolute;right:clamp(28px,10vw,145px);top:92px;width:175px;height:175px;display:flex;align-items:center;justify-content:center;flex-direction:column;border:1px solid #ffffff42;border-radius:50%;color:#ffb69e;transform:rotate(9deg)}
+.help-hero-stamp strong{color:#fff;font-size:54px;font-weight:800;line-height:1;letter-spacing:-.07em}
+.help-hero-stamp span{font-size:9px;font-weight:800;letter-spacing:.22em}
+.help-main{padding-top:0;padding-bottom:68px}
+.help-quick-links{position:relative;z-index:2;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:-24px;border:1px solid #e3e7e9;border-radius:9px;background:#fff;box-shadow:0 14px 35px #1028380c}
+.help-quick-card{min-height:103px;display:grid;grid-template-columns:35px 1fr 16px;align-items:center;gap:12px;padding:18px;border-right:1px solid #e8ecee;color:#173143;transition:background .16s ease}
+.help-quick-card:first-child{border-radius:9px 0 0 9px}
+.help-quick-card:last-child{border-right:0;border-radius:0 9px 9px 0}
+.help-quick-card:hover{background:#fff8f5;color:#d94724}
+.help-card-icon{width:32px;height:32px;display:grid;place-items:center;border-radius:7px;background:#fff0eb;color:#d94724;font-size:10px;font-weight:800}
+.help-quick-card strong,.help-quick-card small{display:block}
+.help-quick-card strong{font-size:12px;font-weight:750}
+.help-quick-card small{margin-top:5px;color:#78868d;font-size:10px;line-height:1.45}
+.help-quick-card>b{color:#d94724;font-size:14px;font-weight:500}
+.help-content-grid{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(260px,.8fr);align-items:start;gap:clamp(30px,6vw,80px);padding-top:58px}
+.help-section-heading{margin-bottom:24px}
+.help-section-heading h2{margin:8px 0 7px;color:#153143;font-size:clamp(24px,3vw,32px);font-weight:800;letter-spacing:-.045em}
+.help-section-heading p{margin:0;color:#73818a;font-size:13px}
+.help-faq-list{border-top:1px solid #dfe5e7}
+.help-faq{border-bottom:1px solid #dfe5e7}
+.help-faq summary{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 2px;color:#1c3544;font-size:13px;font-weight:700;cursor:pointer;list-style:none}
+.help-faq summary::-webkit-details-marker{display:none}
+.help-faq summary>span{width:25px;height:25px;flex:0 0 25px;display:grid;place-items:center;border-radius:50%;background:#fff;color:#d94724;font-size:17px;font-weight:400;transition:transform .15s ease}
+.help-faq[open] summary>span{transform:rotate(45deg)}
+.help-faq-answer{max-width:650px;padding:0 38px 18px 2px;color:#6f7d85;font-size:12px;line-height:1.8}
+.help-faq-answer a{color:#d94724;font-weight:700}
+.help-contact-card{overflow:hidden;border:1px solid #e2e7e9;border-radius:10px;background:#fff;box-shadow:0 8px 24px #10283808}
+.help-contact-top{padding:24px 24px 26px}
+.help-contact-mark{width:42px;height:42px;display:grid;place-items:center;margin-bottom:20px;border-radius:10px;background:#102d3e;color:#fff;font-size:14px;font-weight:900;letter-spacing:-1px}
+.help-contact-top h2{margin:8px 0;color:#173143;font-size:25px;font-weight:800;letter-spacing:-.05em}
+.help-contact-top p{margin:0 0 17px;color:#77858c;font-size:12px;line-height:1.7}
+.help-contact-email{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px;border:1px solid #e8edef;border-radius:6px;color:#d94724;font-size:11px;font-weight:750;overflow-wrap:anywhere}
+.help-contact-email+.help-contact-email{margin-top:8px}
+.help-contact-email strong{color:#718087;font-size:10px;font-weight:650;text-align:right}
+.help-business-address{padding:20px 24px 22px;border-top:1px solid #e8edef;background:#f9faf9}
+.help-business-address address{margin:10px 0 17px;color:#304653;font-size:12px;font-style:normal;line-height:1.8}
+.help-business-address address strong{display:inline-block;margin-top:8px;color:#6d7a81;font-size:10px;font-weight:800;letter-spacing:.04em}
+.help-business-address>a{color:#d94724;font-size:11px;font-weight:750}
+.help-business-address>a span{padding-left:6px}
+@media(max-width:900px){.help-quick-links{grid-template-columns:repeat(2,minmax(0,1fr))}.help-quick-card:nth-child(2){border-right:0;border-radius:0 9px 0 0}.help-quick-card:nth-child(3){border-top:1px solid #e8ecee;border-radius:0 0 0 9px}.help-quick-card:last-child{border-top:1px solid #e8ecee;border-radius:0 0 9px 0}.help-content-grid{grid-template-columns:minmax(0,1.3fr) minmax(240px,.8fr);gap:28px}}
+@media(max-width:650px){.help-hero>.container{min-height:335px;padding-bottom:42px}.help-hero-content{padding-top:42px}.help-hero-stamp{right:18px;top:70px;width:105px;height:105px;opacity:.72}.help-hero-stamp strong{font-size:35px}.help-hero-stamp span{font-size:7px}.help-hero-content>p{max-width:280px;font-size:12px}.help-content-grid{grid-template-columns:1fr;padding-top:40px}.help-contact-card{max-width:none}.help-quick-card{min-height:88px;grid-template-columns:29px 1fr 12px;gap:9px;padding:12px 10px}.help-card-icon{width:28px;height:28px}.help-quick-card strong{font-size:10px}.help-quick-card small{font-size:9px}.help-section-heading{margin-bottom:17px}}

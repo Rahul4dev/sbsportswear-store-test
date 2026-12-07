@@ -1,0 +1,6 @@
+import { useEffect, useState } from "react";
+import { Link, useParams } from "react-router-dom";
+import { apiRequest } from "../utils/api";
+import "./management.css";
+
+export default function ContentPage(){const {slug}=useParams();const [page,setPage]=useState(null);const [error,setError]=useState("");useEffect(()=>{let active=true;apiRequest(`/api/pages/${encodeURIComponent(slug)}`).then(({page:result})=>{if(active)setPage(result);}).catch((e)=>setError(e.message));return()=>{active=false;};},[slug]);useEffect(()=>{if(!page)return;const previous=document.title;document.title=page.seoTitle||`${page.title} | S.B. Sportswear Inc.`;let meta=document.querySelector('meta[name="description"]');if(!meta){meta=document.createElement("meta");meta.name="description";document.head.appendChild(meta);}const oldDescription=meta.content;if(page.seoDescription)meta.content=page.seoDescription;return()=>{document.title=previous;if(page.seoDescription)meta.content=oldDescription;};},[page]);return <main className="account-page content-page"><div className="management-kicker">S.B. SPORTSWEAR INC.</div>{error?<><h1>Page not available</h1><p>{error}</p></>:!page?<p>Loading page...</p>:<article><h1>{page.title}</h1><div className="content-page-body">{page.body.split("\n").map((line,index)=><p key={index}>{line}</p>)}</div></article>}<Link to="/">Return home</Link></main>;}

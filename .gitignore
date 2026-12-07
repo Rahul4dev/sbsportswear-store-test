@@ -12,6 +12,10 @@
 /build
 /server/data
 .env
+.env.*
+.env.development
+.env.example
+
 
 # misc
 .DS_Store
